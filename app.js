@@ -1,20 +1,21 @@
 const people = [
-  { name: 'clark', couple: 1, source: 'source/photo-clark.jpeg', hedcut: null, pixel: 'reference/pixel-clark.webp', pixar: 'reference/pixar-clark.png', memoji: 'reference/memoji-clark.png' },
-  { name: 'angie', couple: 1, source: null, hedcut: null, pixel: null },
-  { name: 'brandon', couple: 2, source: 'source/photo-brandon.png', hedcut: 'reference/hecut-brandon.png', pixel: 'reference/pixel-brandon.png', pixar: 'reference/pixar-brandon.png', memoji: 'reference/memoji-brandon.png' },
-  { name: 'melissa', couple: 2, source: 'source/photo-melissa.jpeg', hedcut: 'reference/hedcut-melissa.png', pixel: 'reference/pixel-melissa.png', pixar: 'reference/pixar-melissa.png', memoji: 'reference/memoji-melissa.png' },
-  { name: 'pierre', couple: 3, source: null, hedcut: null, pixel: null },
-  { name: 'anne', couple: 3, source: null, hedcut: null, pixel: null },
-  { name: 'matt', couple: 4, source: null, hedcut: null, pixel: 'reference/pixel-matt.webp' },
-  { name: 'sophia', couple: 4, source: 'source/photo-sophia.jpeg', hedcut: 'reference/headcut-sophia.png', pixel: 'reference/pixel-steph.png', pixar: 'reference/pixar-sophia.png', memoji: 'reference/memoji-sophia.png' },
-  { name: 'claire', couple: 5, source: 'source/photo-claire.jpg', hedcut: 'reference/headcut-claire.png', pixel: 'reference/pixel-claire.png', pixar: 'reference/pixar-claire.png', memoji: 'reference/memoji-claire.png' },
-  { name: 'mike', couple: 5, source: null, hedcut: null, pixel: null },
-  { name: 'kiira', couple: 6, source: null, hedcut: null, pixel: null },
-  { name: 'david', couple: 6, source: null, hedcut: null, pixel: null },
-  { name: 'vic', couple: 7, source: null, hedcut: null, pixel: null },
-  { name: 'nathalie', couple: 7, source: null, hedcut: null, pixel: null },
-  { name: 'tom', couple: 8, source: 'source/photo-tom.png', hedcut: 'reference/hedcut-tom.png', pixel: 'reference/pixel-tom.png', pixar: 'reference/pixar-tom.png', memoji: 'reference/memoji-tom.png' },
-  { name: 'steph', couple: 8, source: 'source/photo-steph.png', hedcut: 'reference/headcut-steph.png', pixel: 'reference/pixel-sophia.png', pixar: 'reference/pixar-steph.png', memoji: 'reference/memoji-steph.png' },
+  { name: 'clark', couple: 1, source: 'source/photo-clark.jpeg', hedcut: 'reference/hedcut-clark.png', pixel: 'reference/pixel-clark.webp', memoji: 'reference/memoji-clark.png', picasso: 'reference/picasso-clark.png', kiddo: 'reference/kiddo-clark.png', miitomo: 'reference/miitomo-clark.png' },
+  { name: 'angie', couple: 1, source: 'source/photo-angie.png', hedcut: 'reference/hedcut-angie.png', pixel: 'reference/pixel-angie.png', memoji: 'reference/memoji-angie.png', picasso: 'reference/picasso-angie.png', kiddo: 'reference/kiddo-angie.png', miitomo: 'reference/miitomo-angie.png' },
+  { name: 'brandon', couple: 2, source: 'source/photo-brandon.png', hedcut: 'reference/hecut-brandon.png', pixel: 'reference/pixel-brandon.png', memoji: 'reference/memoji-brandon.png', picasso: 'reference/picasso-brandon.png', kiddo: 'reference/kiddo-brandon.png', miitomo: 'reference/miitomo-brandon.png' },
+  { name: 'melissa', couple: 2, source: 'source/photo-melissa.jpeg', hedcut: 'reference/hedcut-melissa.png', pixel: 'reference/pixel-melissa.png', memoji: 'reference/memoji-melissa.png', picasso: 'reference/picasso-melissa.png', kiddo: 'reference/kiddo-melissa.png', miitomo: 'reference/miitomo-melissa.png' },
+  { name: 'pierre', couple: 3, source: 'source/photo-pierre.jpg', hedcut: 'reference/hedcut-pierre.png', pixel: 'reference/pixel-pierre.png', memoji: 'reference/memoji-pierre.png', picasso: 'reference/picasso-pierre.png', kiddo: 'reference/kiddo-pierre.png', miitomo: 'reference/miitomo-pierre.png' },
+  { name: 'anne', couple: 3, source: 'source/photo-anne.png', hedcut: 'reference/hedcut-anne.png', pixel: 'reference/pixel-anne.png', memoji: 'reference/memoji-anne.png', picasso: 'reference/picasso-anne.png', kiddo: 'reference/kiddo-anne.png', miitomo: 'reference/miitomo-anne.png' },
+  { name: 'matt', couple: 4, source: 'source/photo-matt.png', hedcut: 'reference/hedcut-matt.png', pixel: 'reference/pixel-matt.webp', memoji: 'reference/memoji-matt.png', picasso: 'reference/picasso-matt.png', kiddo: 'reference/kiddo-matt.png', miitomo: 'reference/miitomo-matt.png' },
+  { name: 'sophia', couple: 4, source: 'source/photo-sophia.jpeg', hedcut: 'reference/headcut-sophia.png', pixel: 'reference/pixel-steph.png', memoji: 'reference/memoji-sophia.png', picasso: 'reference/picasso-sophia.png', kiddo: 'reference/kiddo-sophia.png', miitomo: 'reference/miitomo-sophia.png' },
+  { name: 'claire', couple: 5, source: 'source/photo-claire.jpg', hedcut: 'reference/headcut-claire.png', pixel: 'reference/pixel-claire.png', memoji: 'reference/memoji-claire.png', picasso: 'reference/picasso-claire.png', kiddo: 'reference/kiddo-claire.png', miitomo: 'reference/miitomo-claire.png' },
+  { name: 'mike', couple: 5, source: 'source/photo-mike.png', hedcut: 'reference/hedcut-mike.png', pixel: 'reference/pixel-mike.png', memoji: 'reference/memoji-mike.png', picasso: 'reference/picasso-mike.png', kiddo: 'reference/kiddo-mike.png', miitomo: 'reference/miitomo-mike.png' },
+  { name: 'kiira', couple: 6, source: 'source/photo-kiira.png', hedcut: 'reference/hedcut-kiira.png', pixel: 'reference/pixel-kiira.png', memoji: 'reference/memoji-kiira.png', picasso: 'reference/picasso-kiira.png', kiddo: 'reference/kiddo-kiira.png', miitomo: 'reference/miitomo-kiira.png' },
+  { name: 'david', couple: 6, source: 'source/photo-david.png', hedcut: 'reference/hedcut-david.png', pixel: 'reference/pixel-david.png', memoji: 'reference/memoji-david.png', picasso: 'reference/picasso-david.png', kiddo: 'reference/kiddo-david.png', miitomo: 'reference/miitomo-david.png' },
+  { name: 'vic', couple: 7, source: 'source/photo-vic.png', hedcut: 'reference/hedcut-vic.png', pixel: 'reference/pixel-vic.png', memoji: 'reference/memoji-vic.png', picasso: 'reference/picasso-vic.png', kiddo: 'reference/kiddo-vic.png', miitomo: 'reference/miitomo-vic.png' },
+  { name: 'nathalie', couple: 7, source: 'source/photo-nathalie.png', hedcut: 'reference/hedcut-nathalie.png', pixel: 'reference/pixel-nathalie.png', memoji: 'reference/memoji-nathalie.png', picasso: 'reference/picasso-nathalie.png', kiddo: 'reference/kiddo-nathalie.png', miitomo: 'reference/miitomo-nathalie.png' },
+  { name: 'tom', couple: 8, source: 'source/photo-tom.png', hedcut: 'reference/hedcut-tom.png', pixel: 'reference/pixel-tom.png', memoji: 'reference/memoji-tom.png', picasso: 'reference/picasso-tom.png', kiddo: 'reference/kiddo-tom.png', miitomo: 'reference/miitomo-tom.png' },
+  { name: 'steph', couple: 8, source: 'source/photo-steph.png', hedcut: 'reference/headcut-steph.png', pixel: 'reference/pixel-sophia.png', memoji: 'reference/memoji-steph.png', picasso: 'reference/picasso-steph.png', kiddo: 'reference/kiddo-steph.png', miitomo: 'reference/miitomo-steph.png' },
+  { name: 'aly', couple: null, source: 'source/photo-aly.png', hedcut: 'reference/hedcut-aly.png', pixel: 'reference/pixel-aly.png', memoji: 'reference/memoji-aly.png', picasso: 'reference/picasso-aly.png', kiddo: 'reference/kiddo-aly.png', miitomo: 'reference/miitomo-aly.png' },
 ];
 
 const styles = {
@@ -37,25 +38,34 @@ const styles = {
     description: 'Strict monochrome pixel portraits with one unbroken white silhouette stroke. Built to read crisply at both favicon and poster scale.',
     placeholder: 'Ready to render',
   },
-  pixar: {
-    label: 'Pixar watercolor', number: '04', title: 'A little sunlit.',
-    description: 'Warm, watercolor-like 3D characters with sunlit Mediterranean color, softly sculpted forms, and an expressive human finish.',
-    placeholder: 'Photo needed',
-  },
   memoji: {
-    label: 'Memoji mood', number: '05', title: 'Big feelings, tiny heads.',
+    label: 'Memoji mood', number: '04', title: 'Big feelings, tiny heads.',
     description: 'Friendly 3D profile avatars with clear likeness, playful proportions, bright expressions, and a clean sky-blue studio field.',
     placeholder: 'Photo needed',
+  },
+  picasso: {
+    label: 'Podcasso', number: '05', title: 'In bold planes.',
+    description: 'Expressive cubist portraits with fractured facial planes, hand-drawn outlines, and rich painted color.',
+    placeholder: 'Photo needed',
+  },
+  kiddo: {
+    label: 'Kiddo', number: '06', title: 'Drawn by hand.',
+    description: 'Naïve, childlike ink portraits with off-kilter proportions, playful line weight, tiny restrained color accents, and a soft paper field.',
+    placeholder: 'Ready to render',
+  },
+  miitomo: {
+    label: 'Miitomo', number: '07', title: 'Small smiles.',
+    description: 'Simple 3D game avatars with bright expressions, round forms, and clear, friendly likenesses.',
+    placeholder: 'Ready to render',
   }
 };
 
-const recipes = [
-  { title: 'Crop & identity', text: 'Square canvas, shoulders included, eyes near the upper third. Preserve likeness, hair shape, glasses, and expression—do not beautify or change age.' },
-  { title: 'Editorial ink', text: 'Single-subject newspaper hedcut illustration. Fine black ink crosshatching, hand-engraved linework, warm ivory paper, centered head and shoulders. No text, no border.' },
-  { title: 'Pixel portrait', text: 'Strict black-and-white pixel-art bust on transparent background. High contrast, 1-bit palette, crisp 90° pixel edges, a continuous white outline around the entire figure.' },
-  { title: 'Pixar watercolor', text: 'A sunlit, stylized 3D watercolor character portrait; soft gouache brush texture, rounded forms, gentle expression, Mediterranean color and light, no photorealism, square composition.' },
-  { title: 'Memoji mood', text: 'A friendly expressive 3D profile avatar with smooth rounded features, large expressive eyes, a clear happy emotion, a clean sky-blue background, and a square head-and-shoulders composition.' },
-];
+const ASSET_VERSION = '20260821-11';
+
+// Add a key here when a new render is archived. Include v1 and every later path,
+// for example: 'clark:kiddo': ['reference/versions/kiddo/clark/v1.png', 'reference/versions/kiddo/clark/v2.png'].
+// v1 is inferred for every existing rendered avatar and lives in reference/versions/.
+const VERSION_PATHS = {};
 
 let activeStyle = 'all';
 let shuffledPeople = shufflePairOrder();
@@ -67,10 +77,27 @@ const selectionCount = document.querySelector('#selectionCount');
 const selectionLabel = document.querySelector('#selectionLabel');
 const toast = document.querySelector('#toast');
 const lightbox = document.querySelector('#lightbox');
-const styleSheet = document.querySelector('#styleSheet');
+const versionPicker = document.querySelector('#versionPicker');
 let toastTimer;
+let previewKey = null;
+let previewTouchStart = null;
 
 function assetKey(person, style) { return `${person.name}:${style}`; }
+function imageUrl(path) { return `${path}?v=${ASSET_VERSION}`; }
+function versionPaths(person, style) {
+  const originalPath = person[style];
+  if (!originalPath) return [];
+  if (style === 'source') return [originalPath];
+  const configuredPaths = VERSION_PATHS[assetKey(person, style)];
+  if (configuredPaths) return configuredPaths;
+  const extension = originalPath.slice(originalPath.lastIndexOf('.'));
+  return [`reference/versions/${style}/${person.name}/v1${extension}`];
+}
+function latestVersion(person, style) { return versionPaths(person, style).length; }
+function versionedAssetPath(person, style, version = latestVersion(person, style)) {
+  return versionPaths(person, style)[version - 1] || null;
+}
+function currentAssetPath(person, style) { return versionedAssetPath(person, style); }
 const concreteStyles = () => Object.keys(styles).filter(style => style !== 'all');
 function availableKeys(style = activeStyle) {
   const styleList = style === 'all' ? concreteStyles() : [style];
@@ -88,18 +115,21 @@ function renderTabs() {
 
 function avatarCard(person, styleKey) {
   const style = styles[styleKey];
-  const src = person[styleKey];
+  const src = currentAssetPath(person, styleKey);
   if (!src) {
     return `<div class="avatar-card placeholder-card" aria-label="${person.name}: ${style.placeholder}">
       <span class="placeholder-ellipsis" aria-hidden="true">…</span>
     </div>`;
   }
   const id = assetKey(person, styleKey);
-  return `<button class="avatar-card ${selected.has(id) ? 'selected' : ''}" type="button" data-name="${person.name}" data-style="${styleKey}" data-source="${src}" aria-pressed="${selected.has(id)}" aria-label="Select ${person.name}, ${style.label}">
-    <img class="avatar-image" src="${src}" alt="" loading="lazy" data-source-photo="${styleKey === 'source'}" />
-    <span class="card-topline"><span class="couple-index">${person.couple}</span><span class="select-indicator"></span></span>
-    <span class="card-name">${person.name}</span>
-  </button>`;
+  return `<div class="avatar-card ${selected.has(id) ? 'selected' : ''}" data-name="${person.name}" data-style="${styleKey}" data-source="${src}">
+    <button class="preview-button" type="button" data-preview aria-label="View ${person.name}, ${style.label}">
+      <img class="avatar-image" src="${imageUrl(src)}" alt="" loading="lazy" data-source-photo="${styleKey === 'source'}" />
+      <span class="card-name">${person.name}</span>
+    </button>
+    ${person.couple ? `<span class="couple-index" aria-hidden="true">${person.couple}</span>` : ''}
+    <button class="select-indicator" type="button" data-select aria-pressed="${selected.has(id)}" aria-label="${selected.has(id) ? 'Remove' : 'Select'} ${person.name}, ${style.label} for download"></button>
+  </div>`;
 }
 
 function renderGrid() {
@@ -156,19 +186,31 @@ function changeStyle(style) {
 }
 
 function shufflePairOrder() {
-  const pairs = [];
-  for (let i = 0; i < people.length; i += 2) pairs.push(people.slice(i, i + 2));
-  for (let i = pairs.length - 1; i > 0; i--) {
+  const groupsByCouple = new Map();
+  const groups = [];
+  people.forEach(person => {
+    if (!person.couple) {
+      groups.push([person]);
+      return;
+    }
+    if (!groupsByCouple.has(person.couple)) {
+      const group = [];
+      groupsByCouple.set(person.couple, group);
+      groups.push(group);
+    }
+    groupsByCouple.get(person.couple).push(person);
+  });
+  for (let i = groups.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [pairs[i], pairs[j]] = [pairs[j], pairs[i]];
+    [groups[i], groups[j]] = [groups[j], groups[i]];
   }
-  return pairs.flat();
+  return groups.flat();
 }
 
 function shuffleCouples() {
   shuffledPeople = shufflePairOrder();
   document.startViewTransition ? document.startViewTransition(renderGrid) : renderGrid();
-  showToast('Couples shuffled, pairs intact.');
+  showToast('People shuffled, couples intact.');
 }
 
 function showToast(message) {
@@ -178,36 +220,100 @@ function showToast(message) {
   toastTimer = window.setTimeout(() => toast.classList.remove('show'), 2600);
 }
 
-function openPreview(button) {
+function setPreview(key, direction = 0, requestedVersion = null) {
+  const [name, style] = key.split(':');
+  const person = people.find(item => item.name === name);
+  if (!person?.[style]) return;
+  const totalVersions = latestVersion(person, style);
+  const version = style === 'source' ? 1 : Math.min(totalVersions, Math.max(1, requestedVersion || totalVersions));
+  const src = versionedAssetPath(person, style, version);
+  if (!src) return;
   const image = document.createElement('img');
-  image.src = button.dataset.source;
-  image.alt = `${button.dataset.name} — ${styles[button.dataset.style].label}`;
-  document.querySelector('#lightboxStage').replaceChildren(image);
-  document.querySelector('#lightboxName').textContent = button.dataset.name;
-  document.querySelector('#lightboxStyle').textContent = styles[button.dataset.style].label;
-  lightbox.showModal();
+  image.className = `lightbox-image ${direction ? (direction > 0 ? 'from-right' : 'from-left') : ''}`;
+  image.src = imageUrl(src);
+  image.alt = `${name} — ${styles[style].label}`;
+  document.querySelector('#lightboxStage').querySelector('.lightbox-image')?.remove();
+  document.querySelector('#lightboxStage').prepend(image);
+  document.querySelector('#lightboxName').textContent = name;
+  document.querySelector('#lightboxStyle').textContent = styles[style].label;
+  versionPicker.hidden = style === 'source';
+  versionPicker.innerHTML = style === 'source' ? '' : `<span>Version</span>${Array.from({ length: totalVersions }, (_, index) => {
+    const itemVersion = index + 1;
+    return `<button type="button" data-preview-version="${itemVersion}" aria-pressed="${itemVersion === version}">v${itemVersion}</button>`;
+  }).join('')}`;
+  previewKey = key;
+  document.querySelector('#previousPreviewButton').disabled = availableKeys().length < 2;
+  document.querySelector('#nextPreviewButton').disabled = availableKeys().length < 2;
+}
+
+function openPreview(card) {
+  setPreview(`${card.dataset.name}:${card.dataset.style}`);
+  if (!lightbox.open) lightbox.showModal();
+}
+
+function movePreview(direction) {
+  const keys = availableKeys();
+  if (keys.length < 2) return;
+  const currentIndex = Math.max(0, keys.indexOf(previewKey));
+  setPreview(keys[(currentIndex + direction + keys.length) % keys.length], direction);
+}
+
+function closePreview() {
+  if (!lightbox.open || lightbox.dataset.closing) return;
+  lightbox.dataset.closing = 'true';
+  const finishClose = event => {
+    if (event.target !== lightbox || event.animationName !== 'lightbox-out') return;
+    lightbox.removeEventListener('animationend', finishClose);
+    delete lightbox.dataset.closing;
+    lightbox.close();
+  };
+  lightbox.addEventListener('animationend', finishClose);
 }
 
 grid.addEventListener('click', event => {
-  const card = event.target.closest('[data-source]');
+  const card = event.target.closest('.avatar-card[data-source]');
   if (!card) return;
-  const key = `${card.dataset.name}:${card.dataset.style}`;
-  if (event.shiftKey || event.metaKey || event.ctrlKey || card.classList.contains('selected')) {
+  if (event.target.closest('[data-select]')) {
+    const key = `${card.dataset.name}:${card.dataset.style}`;
     selected.has(key) ? selected.delete(key) : selected.add(key);
     renderGrid(); renderSelection();
-  } else {
-    selected.add(key);
-    renderGrid(); renderSelection();
-    openPreview(card);
+    return;
   }
+  if (!event.target.closest('[data-preview]')) return;
+  openPreview(card);
 });
+
+document.querySelector('#previousPreviewButton').addEventListener('click', () => movePreview(-1));
+document.querySelector('#nextPreviewButton').addEventListener('click', () => movePreview(1));
+versionPicker.addEventListener('click', event => {
+  const button = event.target.closest('[data-preview-version]');
+  if (!button || !previewKey) return;
+  setPreview(previewKey, 0, Number(button.dataset.previewVersion));
+});
+document.addEventListener('keydown', event => {
+  if (!lightbox.open) return;
+  if (event.key === 'ArrowLeft') { event.preventDefault(); movePreview(-1); }
+  if (event.key === 'ArrowRight') { event.preventDefault(); movePreview(1); }
+});
+document.querySelector('#lightboxStage').addEventListener('pointerdown', event => {
+  previewTouchStart = { x: event.clientX, y: event.clientY };
+});
+document.querySelector('#lightboxStage').addEventListener('pointerup', event => {
+  if (!previewTouchStart) return;
+  const deltaX = event.clientX - previewTouchStart.x;
+  const deltaY = event.clientY - previewTouchStart.y;
+  previewTouchStart = null;
+  if (Math.abs(deltaX) < 45 || Math.abs(deltaX) < Math.abs(deltaY)) return;
+  movePreview(deltaX < 0 ? 1 : -1);
+});
+document.querySelector('#lightboxStage').addEventListener('pointercancel', () => { previewTouchStart = null; });
 
 tabs?.addEventListener('click', event => { const tab = event.target.closest('[data-style]'); if (tab) changeStyle(tab.dataset.style); });
 document.querySelector('#shuffleButton').addEventListener('click', shuffleCouples);
 document.querySelector('#shuffleMobileButton')?.addEventListener('click', shuffleCouples);
-document.querySelector('#styleSheetButton').addEventListener('click', () => styleSheet.showModal());
-document.querySelector('#closeStyleSheetButton').addEventListener('click', () => styleSheet.close());
-document.querySelector('#closeLightboxButton').addEventListener('click', () => lightbox.close());
+document.querySelector('#closeLightboxButton').addEventListener('click', closePreview);
+lightbox.addEventListener('cancel', event => { event.preventDefault(); closePreview(); });
+lightbox.addEventListener('click', event => { if (event.target === lightbox) closePreview(); });
 document.querySelector('#clearSelectionButton').addEventListener('click', () => { selected.clear(); renderGrid(); renderSelection(); });
 document.querySelector('#selectAllButton')?.addEventListener('click', () => {
   const assets = availableKeys();
@@ -253,7 +359,7 @@ async function downloadSelection() {
   const assets = [...selected].map(key => {
     const [name, style] = key.split(':');
     const person = people.find(item => item.name === name);
-    return { name, style, src: person?.[style] };
+    return { name, style, src: person ? currentAssetPath(person, style) : null };
   }).filter(asset => asset.src);
   if (!assets.length) return showToast('Choose at least one ready image first.');
   try {
@@ -271,18 +377,4 @@ async function downloadSelection() {
 }
 
 document.querySelector('#downloadSelectedButton').addEventListener('click', downloadSelection);
-document.querySelector('#downloadAllButton').addEventListener('click', () => {
-  availableKeys().forEach(key => selected.add(key));
-  renderGrid(); renderSelection(); downloadSelection();
-});
-document.querySelector('#recipeGrid').innerHTML = recipes.map(recipe => `<article class="recipe-card"><h3>${recipe.title}</h3><p>${recipe.text}</p></article>`).join('');
-
-// Tap a preview to select it, giving mobile users a quick browse → collect flow.
-document.querySelector('#lightboxStage').addEventListener('click', () => {
-  const name = document.querySelector('#lightboxName').textContent;
-  const style = Object.entries(styles).find(([, value]) => value.label === document.querySelector('#lightboxStyle').textContent)?.[0];
-  if (!name || !style) return;
-  selected.add(`${name}:${style}`); renderGrid(); renderSelection(); lightbox.close(); showToast('Added to your selection.');
-});
-
 renderGrid(); renderSelection();

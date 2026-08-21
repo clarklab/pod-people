@@ -3,24 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F5F1E9" />
-    <title>Pod People — avatar library</title>
+    <meta name="theme-color" content="#FFFFFF" />
+    <title>Pod People — Avatar Library</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:opsz,wght@17..18,400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20260821-11" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <main class="app-shell">
       <header class="topbar">
-        <a class="wordmark" href="#top" aria-label="Pod People home">POD<span>PEOPLE</span></a>
+        <a class="wordmark" href="#top" aria-label="Pod People home">
+          <span class="wordmark-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M16 3.5c-6.1 0-10.5 4.2-10.5 10.4v4.2c0 5.8 4.7 10.4 10.5 10.4s10.5-4.6 10.5-10.4v-4.2C26.5 7.7 22.1 3.5 16 3.5Z" /><path d="M10.7 14.8h.1M21.2 14.8h.1M11.5 20c1.4 1.2 3 1.8 4.5 1.8s3.1-.6 4.5-1.8" /></svg>
+          </span>
+          <span class="wordmark-name"><strong>Pod</strong> People</span>
+        </a>
         <div class="topbar-actions">
           <button class="icon-button desktop-only" id="shuffleButton" type="button" title="Shuffle couples" aria-label="Shuffle couples">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3h4v4M3 7h3.2c1.2 0 2.3.6 3 1.6L15 16c.7 1 1.8 1.6 3 1.6H21M17 17h4v4M3 17h3.2c1.2 0 2.3-.6 3-1.6l1.2-1.6M15 8l1.2-1.6c.7-1 1.8-1.6 3-1.6H21" /></svg>
           </button>
-          <button class="small-button library-button" id="styleSheetButton" type="button"><span class="button-dot"></span>Style sheet</button>
-          <button class="primary-button desktop-only" id="downloadAllButton" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 20h14" /></svg>Download set</button>
         </div>
       </header>
 
@@ -38,27 +41,29 @@
     </aside>
 
     <dialog class="lightbox" id="lightbox">
-      <button class="dialog-close" id="closeLightboxButton" type="button" aria-label="Close preview">×</button>
-      <div class="lightbox-stage" id="lightboxStage"></div>
-      <div class="lightbox-caption">
-        <p id="lightboxName"></p>
-        <span id="lightboxStyle"></span>
-      </div>
-    </dialog>
-
-    <dialog class="bottom-sheet" id="styleSheet">
-      <div class="sheet-handle" aria-hidden="true"></div>
-      <button class="dialog-close sheet-close" id="closeStyleSheetButton" type="button" aria-label="Close style sheet">×</button>
-      <div class="sheet-content">
-        <p class="section-kicker">MATCHING RECIPE</p>
-        <h2>Style direction,<br /><em>saved.</em></h2>
-        <p class="sheet-intro">Every new avatar begins with the same square crop, a single source portrait, and the matching recipe below. Keep the subject’s expression and signature features; change only the rendering language.</p>
-        <div class="recipe-grid" id="recipeGrid"></div>
-        <p class="tip"><span>✦</span>For quality control, compare every new run next to 8–10 approved examples before moving it into this library.</p>
+      <header class="lightbox-toolbar">
+        <div class="lightbox-meta">
+          <div class="lightbox-caption">
+            <p id="lightboxName"></p>
+            <span id="lightboxStyle"></span>
+          </div>
+          <div class="version-picker" id="versionPicker" aria-label="Image version"></div>
+        </div>
+        <button class="dialog-close" id="closeLightboxButton" type="button" aria-label="Close preview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17" /></svg>
+        </button>
+      </header>
+      <div class="lightbox-stage" id="lightboxStage">
+        <button class="lightbox-nav lightbox-prev" id="previousPreviewButton" type="button" aria-label="Previous avatar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7" /></svg>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="nextPreviewButton" type="button" aria-label="Next avatar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7" /></svg>
+        </button>
       </div>
     </dialog>
 
     <div class="toast" id="toast" role="status"></div>
-    <script src="app.js"></script>
+  <script src="app.js?v=20260821-11"></script>
   </body>
 </html>
