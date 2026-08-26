@@ -60,10 +60,10 @@ const styles = {
   }
 };
 
-const ASSET_VERSION = '20260825-1';
+const ASSET_VERSION = '20260826-1';
 
 // Add a key here when a new render is archived. Include v1 and every later path,
-// for example: 'clark:kiddo': ['reference/versions/kiddo/clark/v1.png', 'reference/versions/kiddo/clark/v2.png'].
+// for example: 'clark:kiddo': ['reference/versions/kiddo/clark/v1.webp', 'reference/versions/kiddo/clark/v2.webp'].
 // v1 is inferred for every existing rendered avatar and lives in reference/versions/.
 const VERSION_PATHS = {};
 
@@ -84,14 +84,14 @@ let previewTouchStart = null;
 
 function assetKey(person, style) { return `${person.name}:${style}`; }
 function imageUrl(path) { return `${path}?v=${ASSET_VERSION}`; }
+function webpPath(path) { return path.replace(/\.(png|jpe?g)$/i, '.webp'); }
 function versionPaths(person, style) {
   const originalPath = person[style];
   if (!originalPath) return [];
-  if (style === 'source') return [originalPath];
+  if (style === 'source') return [webpPath(originalPath)];
   const configuredPaths = VERSION_PATHS[assetKey(person, style)];
-  if (configuredPaths) return configuredPaths;
-  const extension = originalPath.slice(originalPath.lastIndexOf('.'));
-  return [`reference/versions/${style}/${person.name}/v1${extension}`];
+  if (configuredPaths) return configuredPaths.map(webpPath);
+  return [`reference/versions/${style}/${person.name}/v1.webp`];
 }
 function latestVersion(person, style) { return versionPaths(person, style).length; }
 function versionedAssetPath(person, style, version = latestVersion(person, style)) {
@@ -124,7 +124,7 @@ function avatarCard(person, styleKey) {
   const id = assetKey(person, styleKey);
   return `<div class="avatar-card ${selected.has(id) ? 'selected' : ''}" data-name="${person.name}" data-style="${styleKey}" data-source="${src}">
     <button class="preview-button" type="button" data-preview aria-label="View ${person.name}, ${style.label}">
-      <img class="avatar-image" src="${imageUrl(src)}" alt="" loading="lazy" data-source-photo="${styleKey === 'source'}" />
+      <img class="avatar-image" src="${imageUrl(src)}" alt="" loading="lazy" decoding="async" data-source-photo="${styleKey === 'source'}" />
       <span class="card-name">${person.name}</span>
     </button>
     ${person.couple ? `<span class="couple-index" aria-hidden="true">${person.couple}</span>` : ''}
@@ -224,14 +224,17 @@ function setPreview(key, direction = 0, requestedVersion = null) {
   image.className = `lightbox-image ${direction ? (direction > 0 ? 'from-right' : 'from-left') : ''}`;
   image.src = imageUrl(src);
   image.alt = `${name} — ${styles[style].label}`;
+  image.decoding = 'async';
+  image.fetchPriority = 'high';
   document.querySelector('#lightboxStage').querySelector('.lightbox-image')?.remove();
   document.querySelector('#lightboxStage').prepend(image);
   document.querySelector('#lightboxName').textContent = name;
   document.querySelector('#lightboxStyle').textContent = styles[style].label;
-  versionPicker.hidden = style === 'source';
-  versionPicker.innerHTML = style === 'source' ? '' : `<span>Version</span>${Array.from({ length: totalVersions }, (_, index) => {
+  const hasVersionHistory = style !== 'source' && totalVersions > 1;
+  versionPicker.hidden = !hasVersionHistory;
+  versionPicker.innerHTML = !hasVersionHistory ? '' : `<span>Version</span>${Array.from({ length: totalVersions }, (_, index) => {
     const itemVersion = index + 1;
-    return `<button type="button" data-preview-version="${itemVersion}" aria-pressed="${itemVersion === version}">v${itemVersion}</button>`;
+    return `<button type="button" data-preview-version="${itemVersion}" aria-pressed="${itemVersion === version}" aria-label="View version ${itemVersion}">${itemVersion}</button>`;
   }).join('')}`;
   previewKey = key;
   document.querySelector('#previousPreviewButton').disabled = availableKeys().length < 2;
