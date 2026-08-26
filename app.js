@@ -24,22 +24,22 @@ const styles = {
     description: 'A full matrix of the archive: original source portraits at the top, then each matching avatar treatment below.',
   },
   source: {
-    label: 'Source portraits', number: '01', title: 'The real thing.',
+    label: 'Source', number: '1', title: 'The real thing.',
     description: 'Source photos are face-centered into a square crop when the gallery loads. Add the remaining photos to complete this source set.',
     placeholder: 'Photo needed',
   },
   hedcut: {
-    label: 'Editorial ink', number: '02', title: 'In the papers.',
+    label: 'Hedcut', number: '2', title: 'In the papers.',
     description: 'Fine cross-hatching, visible paper grain, and a quiet cream field. The existing examples define the house illustration treatment.',
     placeholder: 'Ready to render',
   },
   pixel: {
-    label: 'Pixel portrait', number: '03', title: 'In perfect squares.',
+    label: 'Pixels', number: '3', title: 'In perfect squares.',
     description: 'Strict monochrome pixel portraits with one unbroken white silhouette stroke. Built to read crisply at both favicon and poster scale.',
     placeholder: 'Ready to render',
   },
   memoji: {
-    label: 'Memoji mood', number: '04', title: 'Big feelings, tiny heads.',
+    label: 'Memoji', number: '4', title: 'Big feelings, tiny heads.',
     description: 'Friendly 3D profile avatars with clear likeness, playful proportions, bright expressions, and a clean sky-blue studio field.',
     placeholder: 'Photo needed',
   },
