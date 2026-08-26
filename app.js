@@ -60,7 +60,7 @@ const styles = {
   }
 };
 
-const ASSET_VERSION = '20260821-11';
+const ASSET_VERSION = '20260825-1';
 
 // Add a key here when a new render is archived. Include v1 and every later path,
 // for example: 'clark:kiddo': ['reference/versions/kiddo/clark/v1.png', 'reference/versions/kiddo/clark/v2.png'].
@@ -135,20 +135,12 @@ function avatarCard(person, styleKey) {
 function renderGrid() {
   grid.classList.toggle('matrix-mode', activeStyle === 'all');
   grid.innerHTML = activeStyle === 'all'
-    ? `<div class="matrix-shell"><div class="matrix-name-header"><div class="matrix-name-scroll"><div class="matrix-name-grid"><div class="matrix-type-heading">Type</div>${shuffledPeople.map(person => `<div class="matrix-name">${person.name}</div>`).join('')}</div></div></div><div class="matrix-scroll"><div class="matrix-stage">${concreteStyles().map(styleKey => `<section class="matrix-row"><div class="matrix-label"><span>${styles[styleKey].number}</span><strong>${styles[styleKey].label}</strong></div><div class="matrix-row-grid">${shuffledPeople.map(person => avatarCard(person, styleKey)).join('')}</div></section>`).join('')}</div></div></div>`
+    ? `<div class="matrix-shell"><div class="matrix-stage"><div class="matrix-name-header"><div class="matrix-name-grid"><div class="matrix-type-heading">Type</div><div class="matrix-name-items">${shuffledPeople.map(person => `<div class="matrix-name">${person.name}</div>`).join('')}</div></div></div><div class="matrix-rows">${concreteStyles().map(styleKey => `<section class="matrix-row"><div class="matrix-label"><span>${styles[styleKey].number}</span><strong>${styles[styleKey].label}</strong></div><div class="matrix-row-grid">${shuffledPeople.map(person => avatarCard(person, styleKey)).join('')}</div></section>`).join('')}</div></div></div>`
     : shuffledPeople.map(person => avatarCard(person, activeStyle)).join('');
   grid.querySelectorAll('[data-source-photo="true"]').forEach(image => {
     if (image.complete) normalizeFaceCrop(image);
     else image.addEventListener('load', () => normalizeFaceCrop(image), { once: true });
   });
-  synchronizeMatrixHeader();
-}
-
-function synchronizeMatrixHeader() {
-  const scroller = grid.querySelector('.matrix-scroll');
-  const header = grid.querySelector('.matrix-name-scroll');
-  if (!scroller || !header) return;
-  scroller.addEventListener('scroll', () => { header.scrollLeft = scroller.scrollLeft; }, { passive: true });
 }
 
 async function normalizeFaceCrop(image) {
