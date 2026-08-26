@@ -127,7 +127,6 @@ function avatarCard(person, styleKey) {
       <img class="avatar-image" src="${imageUrl(src)}" alt="" loading="lazy" decoding="async" data-source-photo="${styleKey === 'source'}" />
       <span class="card-name">${person.name}</span>
     </button>
-    ${person.couple ? `<span class="couple-index" aria-hidden="true">${person.couple}</span>` : ''}
     <button class="select-indicator" type="button" data-select aria-pressed="${selected.has(id)}" aria-label="${selected.has(id) ? 'Remove' : 'Select'} ${person.name}, ${style.label} for download"></button>
   </div>`;
 }
